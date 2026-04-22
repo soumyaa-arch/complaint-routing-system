@@ -1,0 +1,11 @@
+complaint_id,text,language,category,location,submission_channel,timestamp
+C001,Water leakage near my house,en,water,Balasore,text,2026-04-20
+C002,रास्ते में गड्ढा है,hi,road,Balasore,audio,2026-04-19
+C003,Street light not working,en,electricity,Bhubaneswar,text,2026-04-18
+C004,Drain overflow causing smell,en,sanitation,Cuttack,video,2026-04-17
+C005,ବିଦ୍ୟୁତ୍ ସମସ୍ୟା ହେଉଛି,or,electricity,Balasore,text,2026-04-16
+C006,Garbage not collected for 3 days,en,sanitation,Bhubaneswar,audio,2026-04-15
+C007,Pothole causing accidents,en,road,Cuttack,text,2026-04-14
+C008,Water supply not available,en,water,Balasore,video,2026-04-13
+C009,Electric pole damaged,en,electricity,Bhubaneswar,text,2026-04-12
+C010,Drain blockage near market,en,sanitation,Balasore,text,2026-04-11

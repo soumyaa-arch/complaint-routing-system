@@ -1,0 +1,16 @@
+complaint_id,text,category,assigned_officer,priority,eta_days,resolution_time_days
+H001,Water leakage in street,water,O001,high,2,1
+H002,Minor water supply issue,water,O005,low,5,4
+H003,Big pothole on highway,road,O002,high,3,2
+H004,Street light flickering,electricity,O003,medium,4,3
+H005,Garbage overflow in colony,sanitation,O004,high,2,2
+H006,Drain blockage problem,sanitation,O008,medium,3,3
+H007,Electric pole fallen,electricity,O003,high,1,1
+H008,Water shortage issue,water,O005,medium,4,3
+H009,Small pothole complaint,road,O006,low,6,5
+H010,Drain smell issue,sanitation,O004,medium,4,3
+H011,Power outage in area,electricity,O007,high,1,1
+H012,Water pipeline damage,water,O001,high,2,2
+H013,Road crack problem,road,O002,medium,4,3
+H014,Garbage not collected,sanitation,O008,high,2,2
+H015,Street light not working,electricity,O003,medium,3,2

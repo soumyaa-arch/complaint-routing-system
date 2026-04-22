@@ -1,0 +1,9 @@
+officer_id,name,department,location,experience_years,skills
+O001,Rajesh Kumar,water,Balasore,5,leakage;pipeline
+O002,Anita Sharma,road,Balasore,7,pothole;construction
+O003,Suresh Nayak,electricity,Bhubaneswar,6,pole;wiring
+O004,Meena Das,sanitation,Cuttack,4,drain;garbage
+O005,Amit Patel,water,Bhubaneswar,8,pipeline;supply
+O006,Kiran Rao,road,Cuttack,5,repair;traffic
+O007,Pooja Singh,electricity,Balasore,3,maintenance
+O008,Sunil Mishra,sanitation,Bhubaneswar,6,cleaning;drain
